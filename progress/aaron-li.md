@@ -1,4 +1,4 @@
-2026-12-14 Mon (4.1h+): Quarterly compensation security issues. Governor compensation. Account securities.
+2026-12-14 Mon (4.7h): Quarterly compensation security issues. Governor compensation. Account securities.
 
 ---
 
