@@ -1,4 +1,4 @@
-2026-12-14 Mon (2.3h): Account securities.
+2026-12-14 Mon (3.1h+): Governor compensation. Account securities.
 
 ---
 
