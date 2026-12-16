@@ -1,4 +1,4 @@
-2026-12-16 Wed (0.5h): Video experiments.
+2026-12-16 Wed (0.9h): Security investigation. Video experiments.
 
 2026-12-15 Tue (5.2h): Security investigation.
 
