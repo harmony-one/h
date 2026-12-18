@@ -1,3 +1,5 @@
+2026-12-18 Fri (0.8h): Domain research.
+
 2026-12-17 Thu (3.2h): Wallet confirmation and operations. Video experiments.
 
 2026-12-16 Wed (0.9h): Security investigation. Video experiments.
