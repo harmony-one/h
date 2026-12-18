@@ -1,4 +1,4 @@
-2026-12-17 Thu (1.9h+): Wallet confirmation and operations. Video experiments.
+2026-12-17 Thu (2.9h): Wallet confirmation and operations. Video experiments.
 
 2026-12-16 Wed (0.9h): Security investigation. Video experiments.
 
