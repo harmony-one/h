@@ -1,4 +1,4 @@
-2026-12-21 Mon (0.7h+): Domain operations.
+2026-12-21 Mon (1.0h): Domain operations.
 
 ---
 
