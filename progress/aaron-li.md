@@ -1,3 +1,5 @@
+2026-12-22 Tue (0.4h): Swarm experiments.
+
 2026-12-21 Mon (3.5h): Domain operations.
 
 ---
