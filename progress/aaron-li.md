@@ -1,4 +1,4 @@
-2026-12-22 Tue (0.5h): Domain operations. Swarm experiments.
+2026-12-22 Tue (0.7h): Security issues. Domain operations. Swarm experiments.
 
 2026-12-21 Mon (3.5h): Domain operations.
 
