@@ -1,4 +1,4 @@
-2026-12-22 Tue (0.7h+): Domain research. Security issues. Domain operations. Swarm experiments.
+2026-12-22 Tue (1.6h+): Swarm experiments. Domain research. Security issues. Domain operations.
 
 2026-12-21 Mon (3.5h): Domain operations.
 
