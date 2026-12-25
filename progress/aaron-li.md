@@ -1,4 +1,4 @@
-2026-12-24 Thu (0.6h): Swarm experiments. Domain research.
+2026-12-24 Thu (0.9h): Swarm experiments. Domain research.
 
 2026-12-23 Wed (1.3h): Domain research. Swarm experiments.
 
