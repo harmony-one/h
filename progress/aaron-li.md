@@ -1,4 +1,4 @@
-2026-12-26 Sat (0.6h+): Swarm experiments.
+2026-12-26 Sat (1.6h+): Swarm experiments.
 
 2026-12-25 Fri (2.8h): Swarm experiments.
 
