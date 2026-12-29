@@ -1,4 +1,4 @@
-2026-12-28 Mon (1.8h+): Swarm experiments.
+2026-12-28 Mon (2.5h): Swarm experiments.
 
 ---
 
