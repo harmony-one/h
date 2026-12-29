@@ -1,3 +1,7 @@
+2026-12-28 Mon (1.3h): Swarm experiments.
+
+---
+
 2026-12-27 Sun (3.9h): Swarm experiments.
 
 2026-12-26 Sat (2.9h): Swarm experiments.
