@@ -1,4 +1,4 @@
-2026-12-30 Wed (8.4h+): Swarm experiments.
+2026-12-30 Wed (2.6h): Swarm experiments.
 
 2026-12-29 Tue (4.0h): Swarm experiments.
 
