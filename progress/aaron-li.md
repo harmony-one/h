@@ -1,4 +1,4 @@
-2027-1-1 Fri (1.1h+): Swarm experiments.
+2027-1-1 Fri (2.1h+): Swarm experiments.
 
 2026-12-31 Thu (6.2h): Swarm experiments.
 
